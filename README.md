@@ -53,6 +53,20 @@ Common fetch/decode steps for all instructions:
 
 <!--
 ## Screenshots
-![Full Circuit](screenshots/circuit.png)
-![Final Result](screenshots/result.png)
+
+### Step 1 (`Kare1`)
+![Step 1](Kare1.png)
+
+### Step 2 (`Kare2`)
+![Step 2](Kare2.png)
+
+### Step 3 (`Kare3`)
+![Step 3](Kare3.png)
+
+### Step 4 (`Kare4`)
+![Step 4](Kare4.png)
+
+### Final State (`Son`)
+![Final State](Son.png)
+
 -->
